@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy-50: #faf5f7;
+  --color-burgundy-100: #f0e0e6;
+  --color-burgundy-200: #ddb8c6;
+  --color-burgundy-300: #c48da3;
+  --color-burgundy-400: #a15f7a;
+  --color-burgundy-500: #7d3a58;
+  --color-burgundy-600: #652d47;
+  --color-burgundy-700: #4e1f35;
+  --color-burgundy-800: #3a1628;
+  --color-burgundy-900: #2a0f1c;
+  --color-burgundy-950: #1a0812;
+
+  --color-dark-50: #e8e8ea;
+  --color-dark-100: #c4c5ca;
+  --color-dark-200: #9a9ca4;
+  --color-dark-300: #6e717b;
+  --color-dark-400: #4a4d56;
+  --color-dark-500: #363940;
+  --color-dark-600: #282b31;
+  --color-dark-700: #1e2026;
+  --color-dark-800: #15171b;
+  --color-dark-900: #0e1013;
+  --color-dark-950: #08090b;
+
+  --color-cream-50: #fefcfa;
+  --color-cream-100: #f5f0eb;
+  --color-cream-200: #e8ddd3;
+  --color-cream-300: #d4c4b5;
+
+  --color-warm-100: #2c1f2e;
+  --color-warm-200: #3d2a3f;
+  --color-warm-300: #4e3550;
+  --color-warm-400: #5f4061;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Spectral", Georgia, serif;
+  --font-sans: "Outfit", system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background: linear-gradient(135deg, #1a0812 0%, #0e1013 40%, #15171b 100%);
+    color: var(--color-cream-100);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+  }
+  * { -webkit-tap-highlight-color: transparent; }
+}
+
+@layer components {
+  .font-display { font-family: var(--font-display); }
+  .font-body { font-family: var(--font-body); }
+  .font-sans { font-family: var(--font-sans); }
+  .text-gradient {
+    background: linear-gradient(135deg, #f5f0eb 0%, #ddb8c6 50%, #c48da3 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-warm {
+    background: linear-gradient(135deg, #f5f0eb 0%, #e8ddd3 30%, #ddb8c6 70%, #a15f7a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .bg-gradient-main {
+    background: linear-gradient(160deg, #1a0812 0%, #2a0f1c 20%, #15171b 50%, #1e2026 80%, #1a0812 100%);
+  }
+  .bg-gradient-warm {
+    background: linear-gradient(135deg, #2c1f2e 0%, #3a1628 30%, #2a0f1c 60%, #1e2026 100%);
+  }
+}
+
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: #1a0812; }
+::-webkit-scrollbar-thumb { background: #4e1f35; border-radius: 10px; }
+::selection { background: rgba(78, 31, 53, 0.4); color: #f5f0eb; }
